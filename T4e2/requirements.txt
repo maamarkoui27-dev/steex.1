@@ -1,0 +1,8 @@
+discord.py[voice]
+PyNaCl
+yt-dlp
+gTTS
+google-generativeai
+python-dotenv
+imageio-ffmpeg
+asyncio
